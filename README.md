@@ -26,6 +26,7 @@ Last updated: November 2024
 | [Opennotas](https://opennotas.io/) | -- | -- | --- |
 | [Otio](https://otio.ai/) | -- | -- | --- |
 | [Remnote](https://remnote.com/) | -- | -- | --- |
+| [Remio](https://remio.ai/) | Closed - Freemium | macOS, Windows | AI memory, local-first knowledge base, multi-format parsing, local indexes, vector retrieval |
 | [Reflect](https://reflect.app/) | -- | -- | --- |
 | [Roam Research](https://roamresearch.com/) | -- | -- | --- |
 | [Scrintal](https://scrintal.com/) | -- | -- | --- |
