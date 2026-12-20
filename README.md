@@ -9,6 +9,7 @@ Last updated: November 2024
 | [AppFlowy](https://appflowy.io/) | -- | -- | --- |
 | [Anytype](https://anytype.io/) | [Open code](https://github.com/anyproto) - Freemium (base: NA) | Windows, Android, iOS, macOS, Linux | Databases, Advanced markdown, Clipper |
 | [Capacities](https://capacities.io/) | -- | -- | --- |
+| [ReMynd](https://remyndai.com/) | Freemium | macOS | Local photographic memory for you and your AI agents, local audio transcription, MCP support |
 | [DEVONThink](https://www.devontechnologies.com/apps/devonthink) | -- | -- | --- |
 | [Dendron](https://dendron.so/) | -- | -- | --- |
 | [Evernote](https://evernote.com/) | -- | -- | --- |
